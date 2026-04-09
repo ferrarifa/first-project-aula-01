@@ -3,13 +3,23 @@
 Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
 Click nbfs://nbhost/SystemFileSystem/Templates/Other/html.html to edit this template
 -->
-<html>
+<html xmlns:th=&quot;http://www.thymeleaf.org&quot;>
     <head>
         <title>TODO supply a title</title>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
     </head>
     <body>
-        <div>TODO write content</div>
+        <header> 
+            <nav>
+                <a href="portal">Página principal</a>
+                <a href="contato">Página de contato</a>
+                <a href="servicos">Página de serviços</a>
+                <a href="perfil">Perfil</a>
+            </nav>
+        </header>
+        <h2>Nome do Usuário: <span th:text="${nome}"></span></h2>
+        <h3>Nome do curso: <span th:text="${curso}"></span></h3>
+        <h4>Linguagem Favorita: <span th:text="${linguagemFavorita}"></span></h4>
     </body>
 </html>
